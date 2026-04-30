@@ -1,0 +1,27 @@
+
+
+[tool.poetry]
+name = "advanced-ml"
+version = "0.1.0"
+description = "Advanced ML project"
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+torch = ">=2.7"
+torchvision = ">=0.15"
+torch-geometric = ">=2.4"
+pandas = ">=2.0"
+matplotlib = ">=3.7"
+seaborn = ">=0.12"
+scikit-learn = ">=1.2"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
